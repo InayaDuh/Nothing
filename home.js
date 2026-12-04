@@ -1,3 +1,22 @@
+document.body.classList.add("intro-active");
+let visits = Number(localStorage.getItem("visits")) || 0;
+visits++;
+localStorage.setItem("visits", visits);
+const visitorCount = document.getElementById("visitorCount");
+visitorCount.textContent = visits.toString().padStart(2, "0");
+
+const loading = document.getElementById("loading");
+setTimeout(() => {
+    loading.textContent = "connection established?";
+    setTimeout(() => {
+        loading.classList.add("loaded");
+        setTimeout(() => {
+            loading.style.display = "none";
+            typeWriter();
+        }, 1000);
+    },1500);
+    }, 3000);
+const icons = document.querySelector(".icons");
 const header = document.querySelector("header");
 const mainContent = document.querySelector("#mainContent");
 const paragraph = document.querySelector(".subtitle p");
@@ -26,8 +45,6 @@ function typeWriter() {
 }
 
 
-typeWriter();
-
 function typeNext() {
     if (nextIndex < nextText.length) {
         title.textContent += nextText.charAt(nextIndex);
@@ -48,10 +65,29 @@ function typeParagraph() {
     } else {
         setTimeout(() => {
             paragraph.textContent = "";
-            mainContent.style.display = "block";
-            mainContent.style.opacity = 1;
-            header.style.display = "block";
-            header.style.display = "flex";
+           paragraph.textContent = "";
+
+document.querySelector(".title").classList.add("intro-exit");
+document.querySelector(".subtitle").classList.add("intro-exit");
+icons.style.opacity = "0";
+
+setTimeout(() => {
+    document.body.classList.remove("intro-active");
+
+    mainContent.style.display = "block";
+    mainContent.style.opacity = 1;
+
+    header.style.display = "flex";
+
+    setTimeout(() => {
+        header.classList.add("visible");
+    }, 100);
+
+    setTimeout(() => {
+        icons.style.display = "none";
+    }, 1500);
+
+}, 1000);
         }, 2000);
     }
 }

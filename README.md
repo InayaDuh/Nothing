@@ -1,2 +1,2 @@
 # Nothing
-A website about orcas to showcase my coding progress.
+A random website to show my coding progress

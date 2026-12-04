@@ -1,3 +1,4 @@
+const header = document.querySelector("header");
 const mainContent = document.querySelector("#mainContent");
 const paragraph = document.querySelector(".subtitle p");
 const paragraphText = paragraph.innerText;
@@ -19,6 +20,7 @@ function typeWriter() {
         setTimeout(() => {
             title.textContent = "";
             typeNext();
+           
         }, 2000);
     }
 }
@@ -48,6 +50,8 @@ function typeParagraph() {
             paragraph.textContent = "";
             mainContent.style.display = "block";
             mainContent.style.opacity = 1;
+            header.style.display = "block";
+            header.style.display = "flex";
         }, 2000);
     }
 }

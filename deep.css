@@ -22,21 +22,7 @@ body{
     text-shadow: 0 0 20px #84a9bd;
   
 }
-@keyframes oceanGlitch{
-    0%,20% {
-        filter: brightness(1);
-    }
-    30% {
-        filter: brightness(0.05);
-    
-    }
-    80%{
-        filter: brightness(0.05);
-    }
-    100%{
-        filter: brightness(0.2);
-    }
-}
+
 .end {
     position: fixed;
     top: 50%;

@@ -212,7 +212,7 @@ body{
     border-radius: 25px;
 }
 .orca-image6{
-       width: 85%;
+       width: 70%;
     height: auto;
     display: block;
     object-fit: cover;
@@ -247,6 +247,16 @@ body{
 }
 .return-choices{
     display: none;
+     font-family: cursive;
+    font-size:17px;
+    text-decoration: none;
+    border-bottom: 1px solid rgba(0, 0, 0, 0.5);
+    padding-bottom: 5px;
+    text-align: center;
+}
+.return-choices:hover{
+    color: brown;
+    letter-spacing: 4px;
 }
 #sup{
     border-radius: 23px 25px;

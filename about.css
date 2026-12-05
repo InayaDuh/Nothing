@@ -238,3 +238,6 @@ body{
     color: brown;
     letter-spacing: 4px;
 }
+.return-choices{
+    display: none;
+}
